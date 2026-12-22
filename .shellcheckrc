@@ -16,4 +16,3 @@ source-path=SCRIPTDIR
 ## This is safe for local repository development and helps ShellCheck follow
 ## sourced files across the checked workspace.
 external-sources=true
-includeAllWorkspaceSymbols=true

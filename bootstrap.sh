@@ -282,7 +282,7 @@ EOF
   read -r _
 
   status 'Checking SSH access to GitHub...'
-  if ssh -o StrictHostKeyChecking=accept-new -T git@github.com 2>&1 | grep -q 'successfully authenticated'; then
+  if grep -q 'successfully authenticated' <<<"$(ssh -o StrictHostKeyChecking=accept-new -T git@github.com 2>&1)"; then
     pass 'SSH auth to GitHub works.'
     auth_mode='ssh'
   else
